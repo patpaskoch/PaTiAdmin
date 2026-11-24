@@ -123,6 +123,14 @@ Split a file when it mixes responsibilities, not before. PaTiShared decides *how
   Owner-approved (2026-10-14, extended 2026-10-17): PaTiGroup's tank-target line is one secure button — right click
   `/target <tank>target` + `/startattack` (the assist macro), left click only target.
   Owner-approved (2026-10-18): two more secure buttons over the tank and the healer name; a click targets that member. No other target or attack.
+  Owner-approved (2026-11-23): PaTiTotem's totem-set button (+ its key binding) is one fixed secure button with a
+  `/castsequence` of the player's chosen totems (one per element). One press = one cast; the sequence moves on only
+  after a cast that worked and resets after combat or a 10 s pause. The macro changes only out of combat; no loops,
+  no skipping of standing totems, never several casts per press.
+  Owner-approved (2026-11-24): PaTiTotem's four totem rows are fixed secure buttons too; a left click casts that
+  element's chosen totem (one click = one cast). The spell changes only out of combat.
+  Owner-approved (2026-11-23): PaTiHeal shows up to three fixed secure item buttons for the best mana potions in the
+  bags (best first). Which potion a button holds changes only out of combat; one click = one potion, nothing by itself.
 - Never work around Blizzard protection (taint tricks, hidden click forwarding, OnUpdate spamming protected calls).
 - Keybindings and macros are the player's: never bind keys, call SaveBindings or create/edit macros automatically.
   Offer bindings through `Bindings.xml` (PaTiLead is the pattern).

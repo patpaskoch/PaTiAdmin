@@ -107,7 +107,12 @@ still needing an in-game test stay here, marked "FIXED IN CODE … awaiting in-g
   needs a place in the UI (menu or buttons) and a decision which windows belong to which preset. Not built; owner
   decides the presets first.
 
-### F27 · PaTiTotem: own totem addon (planned, after wave 1) — low · planned
+### F27 · PaTiTotem: own totem addon (after wave 1) — low · in progress
+- **2026-11-23:** PaTiTotem 0.2.0 builds step 2 as **one** set (no named sets yet): right-click a row or Settings →
+  "Totem set", "Place totems" button + key binding, AGENTS.md §8 exception written. In-game: PT-TOTEM-030…039.
+  Still open: named sets (Solo / Group).
+- **2026-11-24:** item 3 built (owner wish): left-click a row places only that element's chosen totem (secure rows
+  `PaTiTotemRow1..4`, AGENTS.md §8). In-game: PT-TOTEM-040…042.
 - Owner decision 2026-10-02 still holds: PaTiAuras never watches totem/ground auras (PaTiAuras AGENTS.md) — a member
   outside the radius would read as "buff missing" and produce false alerts.
 - Owner decision 2026-11-21: totems get their **own addon, PaTiTotem**, that tracks the **totem itself**:
