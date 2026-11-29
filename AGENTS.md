@@ -129,8 +129,8 @@ Split a file when it mixes responsibilities, not before. PaTiShared decides *how
   no skipping of standing totems, never several casts per press.
   Owner-approved (2026-11-24): PaTiTotem's four totem rows are fixed secure buttons too; a left click casts that
   element's chosen totem (one click = one cast). The spell changes only out of combat.
-  Owner-approved (2026-11-23, extended 2026-11-29): PaTiHeal shows up to four fixed secure item buttons — the two best
-  mana potions and the two best healing potions in the bags (best first). Which potion a button holds changes only out
+  Owner-approved (2026-11-23, extended 2026-11-29): PaTiHeal shows up to five fixed secure item buttons — the two best
+  mana potions, the two best healing potions and the best rejuvenation potion in the bags (best first). Which potion a button holds changes only out
   of combat; one click = one potion, nothing by itself.
 - Never work around Blizzard protection (taint tricks, hidden click forwarding, OnUpdate spamming protected calls).
 - Keybindings and macros are the player's: never bind keys, call SaveBindings or create/edit macros automatically.
