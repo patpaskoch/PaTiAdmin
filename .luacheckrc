@@ -49,7 +49,9 @@ files["**/PaTiQuest/**/*.lua"] = { globals = { "PaTiQuestDB", "SLASH_PATIQUEST1"
 files["**/PaTiDungeon/**/*.lua"] = { globals = { "PaTiDungeonDB", "SLASH_PATIDUNGEON1", "SLASH_PATIDUNGEON2" } }
 files["**/PaTiAuras/**/*.lua"] = { globals = { "PaTiAurasDB", "SLASH_PATIAURAS1", "SLASH_PATIAURAS2" }, read_globals = { "PaTiAlertsAPI" } }
 files["**/PaTiAlerts/**/*.lua"] = { globals = { "PaTiAlertsDB", "SLASH_PATIALERTS1", "SLASH_PATIALERTS2", "PaTiAlertsAPI" } }
-files["**/PaTiSuite/**/*.lua"] = { globals = { "PaTiSuiteDB", "SLASH_PATISUITE1", "SLASH_PATISUITE2" } }
+-- PaTiSuite: reload button at the minimap (owner 2026-11-29): Minimap anchor + ReloadUI on click (not in combat).
+files["**/PaTiSuite/**/*.lua"] = { globals = { "PaTiSuiteDB", "SLASH_PATISUITE1", "SLASH_PATISUITE2" },
+    read_globals = { "Minimap", "ReloadUI" } }
 -- PaTiSocial: DoEmote and SendChatMessage only from a button click (one click = one action; owner 2026-10-02).
 files["**/PaTiSocial/**/*.lua"] = { globals = { "PaTiSocialDB", "SLASH_PATISOCIAL1", "SLASH_PATISOCIAL2" },
     read_globals = { "DoEmote", "SendChatMessage" } }
