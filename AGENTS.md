@@ -137,10 +137,11 @@ Split a file when it mixes responsibilities, not before. PaTiShared decides *how
   Owner-approved (2026-10-14, extended 2026-10-17): PaTiGroup's tank-target line is one secure button — right click
   `/target <tank>target` + `/startattack` (the assist macro), left click only target.
   Owner-approved (2026-10-18): two more secure buttons over the tank and the healer name; a click targets that member. No other target or attack.
-  Owner-approved (2026-11-23): PaTiTotem's totem-set button (+ its key binding) is one fixed secure button with a
-  `/castsequence` of the player's chosen totems (one per element). One press = one cast; the sequence moves on only
-  after a cast that worked and resets after combat or a 10 s pause. The macro changes only out of combat; no loops,
-  no skipping of standing totems, never several casts per press.
+  Owner-approved (2026-11-23, extended 2026-12-03): PaTiTotem's totem-set button (+ its key binding) is one fixed secure
+  button. When Call of the Elements (66842) is learned, PaTiTotem syncs Blizzard's multicast slots (133–136) out of
+  combat via `SetMultiCastSpell` for the active named set and the button casts Call of the Elements in one click;
+  otherwise it uses a `/castsequence` of the chosen totems (one per element, resets after combat or a 10 s pause).
+  Macro and multicast slots change only out of combat; no loops, no skipping of standing totems.
   Owner-approved (2026-11-24): PaTiTotem's four totem rows are fixed secure buttons too; a left click casts that
   element's chosen totem (one click = one cast). The spell changes only out of combat.
   Owner-approved (2026-11-23, extended 2026-11-29): PaTiHeal shows up to five fixed secure item buttons — the two best
